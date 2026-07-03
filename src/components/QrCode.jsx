@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { QrCode as QrIcon } from 'lucide-react';
 
-export default function QrCode({ url = 'https://hub.example.com/jordanvale' }) {
+export default function QrCode({ url = 'https://linktree-chi-azure.vercel.app/' }) {
   const [open, setOpen] = useState(false);
 
   return (

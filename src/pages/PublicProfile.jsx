@@ -116,7 +116,7 @@ export default function PublicProfile() {
         </motion.div>
       </div>
 
-      <QrCode url={`https://linktr.ee/${user.username}`} />
+      <QrCode url={`https://linktree-chi-azure.vercel.app/`} />
     </div>
   );
 }
