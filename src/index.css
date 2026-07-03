@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-950: #060919;
+  --color-bg-900: #0b1230;
+  --color-bg-800: #121b45;
+  --color-indigo: #6f7bf7;
+  --color-violet: #a855f7;
+  --color-cyan: #22d3ee;
+  --color-gold: #fbbf24;
+  --color-text-hi: #f5f6fb;
+  --color-text-lo: #9aa4c7;
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+  --radius-card: 28px;
+  --radius-btn: 16px;
+}
+
+@layer base {
+  html, body, #root {
+    min-height: 100vh;
+  }
+  body {
+    font-family: var(--font-body);
+    color: var(--color-text-hi);
+    background-color: var(--color-bg-950);
+    overflow-x: hidden;
+    transition: background-color 0.5s ease, color 0.4s ease;
+  }
+}
+
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+  .grain {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.035;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+body.theme-light {
+  --color-bg-950: #f4f1ea;
+  --color-bg-900: #ece6da;
+  --color-bg-800: #e3dccb;
+  --color-text-hi: #2a2620;
+  --color-text-lo: #7a7266;
+  --color-indigo: #5a67d8;
+  --color-violet: #9333ea;
+  --color-cyan: #0891b2;
+  --color-gold: #d97706;
+  /* Glass surface for light theme */
+  --glass-bg: rgba(0, 0, 0, 0.045);
+  --glass-border: rgba(0, 0, 0, 0.12);
+  --glass-hover-bg: rgba(0, 0, 0, 0.075);
+  --glass-hover-border: rgba(0, 0, 0, 0.22);
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
