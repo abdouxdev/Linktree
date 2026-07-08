@@ -18,7 +18,7 @@ const profileData = {
     {
       id: 1,
       title: 'Portfolio Website',
-      url: 'https://example.com/portfolio',
+      url: 'https://portfolio-nu-beige-62.vercel.app/',
       description: 'My work & projects — 2026',
       icon: '🌐',
       click_count: 0,
@@ -116,7 +116,7 @@ export default function PublicProfile() {
         </motion.div>
       </div>
 
-      <QrCode url={`https://linktree-chi-azure.vercel.app/`} />
+      <QrCode url={`https://portfolio-nu-beige-62.vercel.app/`} />
     </div>
   );
 }
